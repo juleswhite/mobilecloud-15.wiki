@@ -74,6 +74,7 @@
 72. [Is it necessary to watch the lecture videos prior to doing the programming assignments?](#72)
 73. [Can example code be used for the programming assignments?](#73)
 74. [How Were Professor White's Videos Made and are there PDF Versions of His Material?](#74)
+75. [Can the Concepts Covered for Spring be Extended to Other Web Application Frameworks?](#75)
 
 ## FAQ
 
@@ -217,7 +218,7 @@
 <li> Reading lots of pattern- and framework-oriented software (e.g., java.utils.concurrent, Android source code, the examples from these MOOCs, etc.) and mapping the patterns from the literature to the patterns in the software
 <li> Writing lots of pattern-/framework-oriented software and continually refactoring your code using different patterns to hone your intuition.
 </ul>
-Naturally, this process doesn't happen overnight - I've been doing this for 20+ years and I still learn something new nearly every day!  
+Naturally, this process doesn't happen overnight - we've been doing this for 20+ years and we still learn something new nearly every day!  
 
      Other videos about patterns and frameworks appeared in Section 2 and the Appendix of the [Spring 2013 offering of the POSA MOOC](http://www.dre.vanderbilt.edu/~schmidt/Coursera/spring-2013-posa.html). You can find links to all these videos [here](https://class.coursera.org/posasoftware-001/lecture/index), though you will need to register first at [this link.](https://www.coursera.org/course/posasoftware) If you're a Safari online book club member you should check out the [Design Patterns in Java](http://www.dre.vanderbilt.edu/~schmidt/LiveLessons/) video training series that covers the "Gang-of-Four" design patterns.  You may also want to try implementing the assignments given in my [CS 282](http://www.dre.vanderbilt.edu/~schmidt/cs282/index.html#assignments "Link: http://www.dre.vanderbilt.edu/~schmidt/cs282/index.html#assignments") and [CS 251](http://www.dre.vanderbilt.edu/~schmidt/cs251/index.html#assignments) classes at Vanderbilt.
 
@@ -505,3 +506,7 @@ Naturally, this process doesn't happen overnight - I've been doing this for 20+ 
 74.  <a name="74"></a>**How Were Professor White's Videos Made and are there PDF Versions of His Material?**
 
      A video showing how Professor White uses a lightboard to film his videos appears [here](https://www.youtube.com/watch?v=FYwXOLU4TKk&index=73&list=PLyUlngzGzkztgTizxM6_zqiw8sRj7vBm0).  However, there are no PDF versions of the material he presents - just the videos.
+
+75.  <a name="75"></a>**Can the Concepts Covered for Spring be Extended to Other Web Application Frameworks?**
+
+     The core concepts of many web frameworks are similar (e.g., Model, View, Controller). However, the implementation details are different. If you understand the underlying concepts, it should be *easier* to pick up a new web framework. Going from Java Spring to Ruby on Rails, however, may not be a small jump if you aren't already familiar with Ruby or some of the ideas behind Rails. Java web frameworks are probably closer to Spring than non-Java frameworks that don't use annotations.
