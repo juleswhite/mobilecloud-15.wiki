@@ -92,7 +92,9 @@
 
 2.  <a name="2"></a>**What is the schedule and format for the MOOCs?**
 
-    These MOOCs use a combination of live lectures and recorded lectures, which typically run for 4-5 weeks (the remaining week(s) are used for finishing up the assignments and peer evaluations).  You can view the live lectures in the following ways:
+    These MOOCs use a combination of live lectures and recorded lectures, which typically run for 4-5 weeks (the remaining week(s) are used for finishing up the assignments and peer evaluations).  To master the material and succeed with the programming assignments you should watch both the live lectures <em>and</em> the recorded lectures, unless the recorded lectures are marked as "Supplemental" (as discussed in [FAQ item #3](#3)).
+
+    You can view the live lectures in the following ways:
 
     *   The interactive live lectures will normally be held on Monday mornings, typically starting at 11am eastern time via Google Hangout (the exact times will be posted to the Announcements page of the MOOC). These live lectures constitute the bulk of the "official" content of the MOOC, though some lectures for each week may also pre-recorded (also see [item #3](#3) in the FAQ for info on the so-called "supplemental lectures"). The lectures will be recorded by Google Hangout automatically and the "raw" version of the lecture will be available on YouTube shortly after they complete.
 
