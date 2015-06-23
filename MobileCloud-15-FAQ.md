@@ -514,6 +514,6 @@ Naturally, this process doesn't happen overnight - we've been doing this for 20+
 
      The core concepts of many web frameworks are similar (e.g., Model, View, Controller). However, the implementation details are different. If you understand the underlying concepts, it should be *easier* to pick up a new web framework. Going from Java Spring to Ruby on Rails, however, may not be a small jump if you aren't already familiar with Ruby or some of the ideas behind Rails. Java web frameworks are probably closer to Spring than non-Java frameworks that don't use annotations.
 
-75.  <a name="75"></a>**Can the software examples shown in this MOOC be used by students for other projects?**
+76.  <a name="76"></a>**Can the software examples shown in this MOOC be used by students for other projects?**
 
       Yes, please see the <A HREF="http://www.dre.vanderbilt.edu/~schmidt/MOOC-license.html">MOOC open-source license</A> for details on how to use the software examples shown in this MOOC in other projects.
