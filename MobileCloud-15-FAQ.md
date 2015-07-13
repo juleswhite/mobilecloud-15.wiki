@@ -229,7 +229,7 @@ Naturally, this process doesn't happen overnight - we've been doing this for 20+
 
     The following software is required for these MOOCs:
 
-    *   Android version 5.x (e.g., API version 21 or 22), also known as "Lollipop".
+    *   Android version 5.x (e.g., API version 22), also known as "Lollipop".
     *   Java 7.
     *   Spring.
     *   Eclipse Juno version or later (e.g., Kepler or Luna). See [FAQ item #19](#19) for information on using Android Studio.
