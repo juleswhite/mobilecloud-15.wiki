@@ -268,7 +268,7 @@ Naturally, this process doesn't happen overnight - we've been doing this for 20+
 
 29.  <a name="29"></a>**What are the plans/schedule for offering the MoCCA Specialization again in the future?**
 
-    We plan to offer the entire MoCCA Specialization again in the future -- likely in the late summer or early fall of 2015. As soon as these schedule is finalized the start dates will be posted [here](https://www.coursera.org/specialization/mobilecloudcomputing2/36). Note that Prof. Porter's MOOCs on "Programming Mobile Applications for Android Handheld Systems" at the University of Maryland run much more often than the other MOOCs in the MoCCA Specialization. We also plan to increase the frequency at which the Vanderbilt MOOCs are offered.
+    We plan to offer the entire MoCCA Specialization again in the future -- likely starting in June of 2015 with Part 1 of Professor Porter's <A HREF="https://www.coursera.org/course/androidpart1">Programming Mobile Applications for Android Handheld Systems</A>, which means that the Vanderbilt portion of the MOOCs will probably start in early September 2015.  Each Vanderbilt MOOC runs six weeks, with a week or two between MOOCs. As soon as the final schedule is set the start dates will be posted [here](https://www.coursera.org/specialization/mobilecloudcomputing2/36). Note that Prof. Porter's MOOCs at the University of Maryland run more often than the other MOOCs in the MoCCA Specialization. We also hope to increase the frequency at which the Vanderbilt MOOCs are offered.
 
 30.  <a name="30"></a>**How long will the course material be available online after the MOOC ends?**
 
