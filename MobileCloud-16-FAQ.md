@@ -12,10 +12,9 @@
 10. [How many and what types of quizzes and programming assignments will there be in this MOOC?](#10)
 11. [How can students understand and learn the material in the videos most effectively?](#11)
 12. [How do the CS 282 and CS 251 videos relate to the 2015 MOOC videos?](#12)
-13. [What are "Virtual Office Hours"?](#13)
 14. [Will there be a Statement of Accomplishment or a "with distinction" certificate for students who complete this class?](#14)
 15. [Who is eligible to take the MoCCA Specialization Capstone project course?](#15)
-16. [Do students who took the previous offering of MoCCA Specialization in 2014 need to retake them to continue with subsequent MoCCA Specialization series?](#16)
+16. [Do students who took the previous offering of MoCCA Specialization in 2014 or 2015 need to retake them to continue with subsequent MoCCA Specialization series?](#16)
 17. [What is a "trans-institutional MOOC Specialization"?](#17)
 18. [Is it necessary to take the MOOCs in the MoCCA Specialization in a particular order?](#18)
 19. [Can Android Studio be used as the development environment for the MOOCs?](#19)
@@ -25,7 +24,6 @@
 23. [Which versions of software are required for the MOOCs](#23)
 24. [Can students use programming language [X] for the course?](#24)
 25. [Where are the slides and source code presented in the videos and the code skeletons provided for the programming assignments?](#25)
-26. [How will the 2015 offering of the MOOCs differ from previous offerings?](#26)
 27. [How does the coverage of Android concurrency in Part 2 of the MoCCA Specialization compare/contrast with the coverage in Part 3?](#27)
 28. [Why do these MOOCs' names start with "posa"?](#28)
 29. [What are the plans/schedule for offering the MoCCA Specialization again in the future?](#29)
@@ -63,10 +61,8 @@
 61. [Why have the MOOCs in the MoCCA Specialization been split into multiple courses?](#61)
 62. [Is there a way to get the Android Virtual Device (AVD) emulator to run faster?](#62)
 63. [How can students install/use the SureLogic concurrency analysis tools?](#63)
-64. [How long does it take for the post-processed videos, subtitles, and downloadable MP4 videos to appear for live lectures?](#64)
 65. [How can students get help if their solutions to the programming assignments aren't working?](#65)
 66. [What is a "hook method"?](#66)
-67. [Why do the times/days of the Live Lectures and Virtual Office Hours change?](#67)
 68. [Why do programs fail to download images when running in the Android emulator?](#68)
 69. [Can 3rd-party concurrency libraries or frameworks be used for the programming assignments?](#69)
 70. [Will the source code for the programming assignment solutions be made available?](#70)
@@ -93,29 +89,21 @@
 
 2.  <a name="2"></a>**What is the schedule and format for the MOOCs?**
 
-    These MOOCs use a combination of live lectures and recorded lectures, which typically run for 4-5 weeks (the remaining week(s) are used for finishing up the assignments and peer evaluations).  To master the material and succeed with the programming assignments you should watch both the live lectures <em>and</em> the recorded lectures, unless the recorded lectures are marked as "Supplemental" (as discussed in [FAQ item #3](#3)).
+    These MOOCs run for 4-5 weeks (the remaining week(s) are used for finishing up the assignments and peer evaluations).  To master the material and succeed with the programming assignments you should watch the recorded lectures, unless the recorded lectures are marked as "Supplemental" (as discussed in [FAQ item #3](#3)).
 
-    You can view the live lectures in the following ways:
-
-    *   The interactive live lectures will normally be held on Monday mornings, typically starting at 11am eastern time via Google Hangout (the exact times will be posted to the Announcements page of the MOOC). These live lectures constitute the bulk of the "official" content of the MOOC, though some lectures for each week may also pre-recorded (also see [item #3](#3) in the FAQ for info on the so-called "supplemental lectures"). The lectures will be recorded by Google Hangout automatically and the "raw" version of the lecture will be available on YouTube shortly after they complete.
-
-    *   The raw version will be post-produced and made available as MP4 videos in the MOOC website a day or so after they are presented for students who aren't able to attend the live lectures. These videos will be split into two sections: (1) Slide presentations and (2) Q&A discussions of the slide presentations. Subtitles will be added by Coursera at whatever pace they can manage once the lecture videos are posted on the website.
-
-    We will also hold weekly "Virtual Office Hours" (VOH), which will be held on Wednesday or Thursday mornings, typically starting at 11am eastern time via Google Hangout (the exact times will be posted to the Announcements page of the MOOC). In the VOH sessions I'll answer questions from students and lead impromptu discussions with students live via Google Hangout and YouTube. VOHs will continue until the end of the MOOC (i.e., even after the Live Lectures are done) so I can present my solutions to the assignments and students can ask questions.  We will also use the VOH sessions to continue presenting lecture material that couldn't fit into the Monday timeslot. See [FAQ item #13](#13) for more information on VOH.
-
-     There will be periodic programming assignments that will have a deadline, which will be clearly marked on the MOOC websites and in the course calendar available by clicking on the calendar icon next to the "Upcoming Deadlines" label. This calendar is automatically updated as the material is released.  The programming assignments will be based on material covered in both the live and pre-recorded lectures (but not the Supplemental lectures discussed in [FAQ item #3](#3)).
+     There will be periodic programming assignments that will have a deadline, which will be clearly marked on the MOOC websites and in the course calendar available by clicking on the calendar icon next to the "Upcoming Deadlines" label. This calendar is automatically updated as the material is released.  The programming assignments will be based on material covered in the pre-recorded lectures (but not the Supplemental lectures discussed in [FAQ item #3](#3)).
 
      The programming assignments will be available on Wednesday for the first three weeks of the MOOC. Instructions and skeleton code for the programming assignments will be released via the MOOC [GitHub repository](https://github.com/juleswhite/mobilecloud-15/tree/master/assignments). Assignments will be due exactly two weeks from when they are released. Likewise, there will be weekly quizzes, released by the middle of each week, though their due dates will all be the last day of class so you can take them as time permits. There won't be any "late dates" for quizzes since they are due the last day of class.
 
 3.  <a name="3"></a>**What are "Section 0" Lectures and "Supplemental" Lectures?**
 
-    All the core material in these MOOCs (i.e., Sections 1, 2, and 3) will be presented in Live Lectures, which will be recorded automatically and made available in the "Video Lectures" portion of the MOOC websites, as discussed in [FAQ item #2](#2). In addition, there are supplemental lectures for much (though not all) of the material, including pre-recorded videos from the 2014 POSA MOOC (which are available at the link provided in [FAQ item #27](#27)) and lectures of my Vanderbilt courses on Android (e.g.,[CS 282](http://www.dre.vanderbilt.edu/~schmidt/cs282/) and [CS 251](http://www.dre.vanderbilt.edu/~schmidt/cs251), as discussed in [FAQ item #12](#12)). The Live Lectures are the most up-to-date versions of the material and they tend to run longer than the pre-recorded versions since they go into more detail.  Feel free to watch the supplemental videos at a time and a pace that is most convenient for you if you find them helpful, but you're welcome to skip them altogether if they aren't helpful to you or if you prefer the form/content of the Live Lectures better.
+    There are supplemental lectures for much (though not all) of the material, including pre-recorded videos from the 2014 POSA MOOC (which are available at the link provided in [FAQ item #27](#27)) and lectures of my Vanderbilt courses on Android (e.g.,[CS 282](http://www.dre.vanderbilt.edu/~schmidt/cs282/) and [CS 251](http://www.dre.vanderbilt.edu/~schmidt/cs251), as discussed in [FAQ item #12](#12)). 
 
 4.  <a name="4"></a>**How do these MOOCs compare/contrast with courses at Vanderbilt?**
 
     The material in these MOOCs are based on junior and senior-level undergraduate courses taught at Vanderbilt, such as the [CS 282](http://www.dre.vanderbilt.edu/~schmidt/cs282/) and [CS 251](http://www.dre.vanderbilt.edu/~schmidt/cs251) courses, which focus on teaching mobile software development at both a conceptual level (e.g., an understanding of software patterns, object-oriented design, and frameworks) and a practical level (e.g., experience programming Android applications using Java,[Eclipse](http://www.eclipse.org), and [Git](http://www.gitlab.com)). Students in the Vanderbilt courses are expected to be (1) familiar with Java, Eclipse, and source code control systems and (2) capable of learning new material without significant hand-holding by the teaching staff.
 
-    There is significant synergy between lecture material in CS 282 and CS 251 and the material presented in these MOOCs (earlier versions these lectures are available on my YouTube playlists for [CS 282 in 2013](http://www.youtube.com/watch?v=lHbIwoevePE&list=PLZ9NgFYEMxp50tvT8806xllaCbd31DpDy),[CS 282 in 2014](https://www.youtube.com/playlist?list=PLZ9NgFYEMxp4KSJPUyaQCj7x--NQ6kvcX), and [CS 251 in 2015](https://www.youtube.com/playlist?list=PLZ9NgFYEMxp7lylj-XC8h1kjatOjbh9ne)). Moreover, each time the material is presented it's improved and extended, so every offering is different. Moreover, portions of these MOOCs are presented live (see [FAQ item #2](#2) above), so students who join via Google Hangout can ask questions in real-time. Naturally, the quizzes, programming assignments, and degree of feedback for the Vanderbilt courses are somewhat different from the MOOCs since the Vanderbilt courses have many fewer students (instead of ~80,000 students), which enables significantly more personalized guidance and in-depth assessments from the teaching staff that can't be replicated in a MOOC (yet).
+    There is significant synergy between lecture material in CS 282 and CS 251 and the material presented in these MOOCs (earlier versions these lectures are available on my YouTube playlists for [CS 282 in 2013](http://www.youtube.com/watch?v=lHbIwoevePE&list=PLZ9NgFYEMxp50tvT8806xllaCbd31DpDy),[CS 282 in 2014](https://www.youtube.com/playlist?list=PLZ9NgFYEMxp4KSJPUyaQCj7x--NQ6kvcX), and [CS 251 in 2015](https://www.youtube.com/playlist?list=PLZ9NgFYEMxp7lylj-XC8h1kjatOjbh9ne)). Moreover, each time the material is presented it's improved and extended, so every offering is different. Naturally, the quizzes, programming assignments, and degree of feedback for the Vanderbilt courses are somewhat different from the MOOCs since the Vanderbilt courses have many fewer students (instead of ~80,000 students), which enables significantly more personalized guidance and in-depth assessments from the teaching staff that can't be replicated in a MOOC (yet).
 
 5.  <a name="5"></a>**What are your assumptions about--and expectations for--students taking this MOOC?**
 
@@ -130,7 +118,7 @@
 
 6.  <a name="6"></a>**What is the most effective way to learn material covered in the course and to successfully complete the programming assignments?**
 
-    We recommend watching the videos multiple times, looking for different levels of meaning in the diagrams and the examples. It's particularly important to carefully watch all the videos referenced in the programming assignment descriptions since they provide many relevant tips and insights. Likewise, we recommend reading the material pointed to by links in the slides, as well as material from the (optional) suggested reading. Naturally, participating in the online discussion forum (and ideally, a meetup group if one is available in your area) will help make the course material more engaging and personalized. Additional discussions of the programming assignment goals, requirements, and (ultimately) their solutions will be covered in "Virtual Office Hours" (see the [FAQ entry #13[(#13) on this topic).
+    We recommend watching the videos multiple times, looking for different levels of meaning in the diagrams and the examples. It's particularly important to carefully watch all the videos referenced in the programming assignment descriptions since they provide many relevant tips and insights. Likewise, we recommend reading the material pointed to by links in the slides, as well as material from the (optional) suggested reading. Naturally, participating in the online discussion forum (and ideally, a meetup group if one is available in your area) will help make the course material more engaging and personalized. 
 
 7.  <a name="7"></a>**Can students take this course if they have little/no prior experience programming Android and/or Java in Eclipse?**
 
@@ -166,12 +154,6 @@
 12.  <a name="12"></a>**How do the CS 282 and CS 251 videos relate to the 2015 MOOC videos?**
 
     Many hours of videos from my Vanderbilt courses on Android available on YouTube playlists, including the [2013](http://www.youtube.com/watch?v=lHbIwoevePE&list=PLZ9NgFYEMxp50tvT8806xllaCbd31DpDy)and [2014](https://www.youtube.com/playlist?list=PLZ9NgFYEMxp4KSJPUyaQCj7x--NQ6kvcX)offerings of CS 282 and my [2015](https://www.youtube.com/playlist?list=PLZ9NgFYEMxp7lylj-XC8h1kjatOjbh9ne) offering of CS 251\. These videos overlap with some of the material presented in the 2015 MOOCs. However, these YouTube videos are not a substitute for videos in the 2015 MOOCs, which will be aligned with the programming assignments and topics covered in the MOOC.
-
-13.  <a name="13"></a>**What are "Virtual Office Hours"?**
-
-    "Virtual Office Hours" (VOH) provide an opportunity for instructors to interact in real-time with students once a week to answer questions about material covered in the video lectures, quizzes, and programming assignments. Google Hangout on the Air and YouTube are used as the means to engage with students in VOH. All VOH sessions will be recorded, captioned, and uploaded to the Coursera website so students can watch them at their convenience offline if they can't make it to the live VOH events. Likewise, questions post to the VOH discussion forums will be answered during the sessions. 
-
-    See [this paper](http://www.dre.vanderbilt.edu/~schmidt/PDF/POSA-MOOC.pdf) for more information on VOH. There are YouTube playlists containing VOH videos for the [2013](https://www.youtube.com/playlist?list=PLZ9NgFYEMxp4IcAmAvXPU794VydFkzKeF)and [2014](https://www.youtube.com/playlist?list=PLZ9NgFYEMxp6CV41KZwZGLHo1gD7nbH-l) POSA MOOCs.  The VOH sessions for POA 2015 and beyond are integrated into the weekly videos.
 
 14.  <a name="14"></a>**Will there be a Statement of Accomplishment or "with distinction" certificate for students who complete this class?**
 
@@ -249,15 +231,6 @@ Naturally, this process doesn't happen overnight - we've been doing this for 20+
 
     You can browse the latest/greatest Android source code online [here](https://android.googlesource.com "Link: https://android.googlesource.com") or download it [here](http://source.android.com "Link: http://source.android.com"). Likewise, you can browse the latest/greatest Java source code online [here](http://hg.openjdk.java.net/jdk8/jdk8/jdk/file/687fd7c7986d/src) or download it [here](http://www.mkyong.com/java/where-to-download-jdk-source-code/). For example, if you want to find implementations of the Thread class (both Java and C++ versions) simply google "Thread site:android.googlesource.com" in your browser and you'll get a list of relevant links containing the implementations.
 
-26.  <a name="26"></a>**How will the 2015 offering of these MOOCs differ from previous offerings?**
-
-    The material from the earlier MOOCs is available as follows:
-
-    *   **2014 POSA MOOC** -- All the video lectures, assignments, quizzes, and discussion forum postings from the 2014 offering of the POSA MOOC is available [here](https://class.coursera.org/posa-002/lecture/index), though you will need to register first at [this link.](https://www.coursera.org/course/posa) A summary of the 2014 POSA MOOC is also available [here](http://www.dre.vanderbilt.edu/~schmidt/Coursera/spring-2014-posa.html).
-    *   **2013 POSA MOOC** -- All the video lectures, assignments, quizzes, and discussion forum postings from the 2013 offering of the POSA MOOC are available [here](https://class.coursera.org/posasoftware-001/lecture/index) so you can rewatch the older videos for more information on the themes of object-oriented software patterns, frameworks, and design dimensions. To access this material you will need to register first at [this link.](https://www.coursera.org/course/posasoftware) A summary of the 2013 POSA MOOC is also available [here](http://www.dre.vanderbilt.edu/~schmidt/Coursera/spring-2013-posa.html).
-
-    Although the 2015 MOOCs cover some of the same topics as these previous MOOCs, they will differ in several respects. For example, the 2015 MOOCs won't cover some of the more "abstract" topics we discussed in the 2013 POSA MOOC. For example, we won't have (new) videos on pattern relationships (e.g., pattern sequences, pattern languages, etc.), general discussions of frameworks, design dimensions of concurrency and networking, overview of middleware stacks, etc., since that's outside the scope of Android. Likewise, the 2015 MOOCs differ from the 2014 POSA MOOC since not only is there new material on Android concurrency, but the bulk of the lectures will be live, so there's more opportunity to ask questions. The 2015 MOOCs cover many POSA and GoF patterns addressed in Section 3 of the 2013 POSA MOOC, though they'll be presented in the context of Java and Android instead of C++ and ACE.
-
 27.  <a name="27"></a>**How does the coverage of Android concurrency in Part 2 of the MoCCA Specialization compare/contrast with the coverage in Part 3?**
 
     Part 2 has ~30 minutes worth of coverage on topics pertaining to concurrency in Android. Part 3 has ~6 hours worth of coverage on these topics. It's therefore_much_ more in-depth, focusing on the patterns, frameworks, and best-practices of writing concurrent programs in Android. In addition to showing how to write concurrent Android applications, we'll also walk through the source code implementing the concurrency frameworks provided by Android itself. Moreover, there will be multiple programming assignments that will provide learners with opportunities to practice developing non-trivial concurrent Android applications.
@@ -294,7 +267,7 @@ Naturally, this process doesn't happen overnight - we've been doing this for 20+
 
      Every assignment will be due two weeks from when it is released. Since we don't have the resources to create auto-graded programming assignments, we'll use peer assessment, where five other students in the MOOC compile/run the submitted solutions to ensure that the solution actually produces the expected output (i.e., isn't "faked") and to check other properties of a correct solution that may not be correctly assessed by automated regression tests, which aren't always accurate for concurrent programs.
 
-    As the assignments are released (and prior to their due date) we'll use the Coursera Peer Assessment mechanism to do the actual submissions.  The criteria for peer assessment will be specified in the Peer Assessment description and explained in detail in a Virtual Office Hour session [FAQ item #13](#13) held the day after the deadline for submitting a programming assignment.
+    As the assignments are released (and prior to their due date) we'll use the Coursera Peer Assessment mechanism to do the actual submissions.  The criteria for peer assessment will be specified in the Peer Assessment description and explained in detail in pre-recorded Virtual Office Hour sessions [FAQ item #13](#13).
 
 35.  <a name="35"></a>**Will the links in the MOOC lecture videos be made clickable and/or consolidated into a single convenient location?**
 
@@ -466,9 +439,6 @@ Naturally, this process doesn't happen overnight - we've been doing this for 20+
         f3cd6f9d1effbc1ab14b255937eb5033a85fabc4bO69643d38396666333033342d37
         3939372d343031352d623063312d6237323334633631383839370a646174653d3230
         31352d30352d30360a6ae)]
-64.  <a name="64"></a>**How long does it take for the post-processed videos, subtitles, and downloadable MP4 videos to appear for live lectures?**
-
-    One of the innovative aspects of these MOOCs is that many of the lectures are presented live, which helps keep the material "fresh" and the discussions interactive. Post-processed videos of the live lectures are typically available in the "Video Lectures" page of the MOOC around 6-8 hours after the lectures complete.  However, there's a delay of up to several days while the material is encoded for downloading and subtitled, all of which is handled by Coursera rather than the MOOC teaching staff, who have no control over this process, so you'll need to be patient. The Supplemental Lectures are already subtitled, however, so if you'd like to read transcripts of earlier presentations on many of these topics feel free to watch those videos while the encoding and subtitling of the live lectures is occurring.
 
 65.  <a name="65"></a>**How can students get help if their solutions to the programming assignments aren't working?**
 
@@ -477,10 +447,6 @@ Naturally, this process doesn't happen overnight - we've been doing this for 20+
 66.  <a name="66"></a>**What is a "hook method"?**
 
     A hook method is a specific point in a framework-based program where developers can customize generic framework components with callbacks that the framework invokes to run application-specific logic. Hook methods in Java-based frameworks (such as Android) are typically defined by extending a super class or implementing an interface & overriding a virtual (possibly abstract) method. The run() method in a Java Thread/Runnable is a good example of a hook method that is discussed in the Week 1 lectures.
-
-67.  <a name="67"></a>**Why do the times/days of the Live Lectures and Virtual Office Hours change?**
-
-    There is no single time/day that is perfect for all the students from around the world. Moreover, I have other commitments during the week. As a result, the times/dates of the Live Lectures and Virtual Office Hours on Google Hangout may change from week-to-week. The schedule of the Google Hangout sessions for each will be posted prior to the start of each week. If you're unable to attend in person please feel free to post questions in the appropriate discussion forum (i.e., either [Lectures](https://class.coursera.org/posaconcurrency-001/forum/list?forum_id=8) or [Virtual Office Hours](https://class.coursera.org/posaconcurrency-001/forum/list?forum_id=10013)) and I'll answer them during the session.
 
 68.  <a name="68"></a>**Why do programs fail to download images when running in the Android emulator?**
 
@@ -492,7 +458,7 @@ Naturally, this process doesn't happen overnight - we've been doing this for 20+
 
 70.  <a name="70"></a>**Will the source code for the programming assignment solutions be made available?**
 
-    The source code will *not* be made available, but we'll go over the solutions in Virtual Office Hours.
+    The source code will *not* be made available, but we'll go over the solutions in the pre-recorded Virtual Office Hours videos.
 
 71.  <a name="71"></a>**What sorts of classes go into the utils directory and are they always used for each assignment?**
 
